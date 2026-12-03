@@ -1,80 +1,50 @@
 # Carlos Palma Arzubialde, CQF
 
-**Capital Markets Executive | Quantitative Finance | Data Science | AI and Automation**
+**Capital Markets Executive | Applied AI Engineering | Forward Deployed Engineering**
 
-I am a financial executive and quantitative practitioner with more than a decade of experience in institutional investments, asset management, capital markets and trading.
+I work at the intersection of business, finance, data science and artificial intelligence.
 
-My work combines financial market expertise with Python, data science, machine learning and automation to improve investment decisions, trading processes, risk controls and financial products.
+My background spans institutional investments, asset management, capital markets, trading and executive leadership. Today, I focus on building AI-powered systems, intelligent automation and technology solutions for real-world business problems.
 
-## Professional focus
+I am particularly interested in bridging the gap between emerging AI capabilities and practical enterprise deployment.
 
-- Institutional investments and capital markets
-- Fixed income, equities, FX and derivatives
-- Quantitative finance and relative-value strategies
-- Financial forecasting and time-series modeling
-- Portfolio analytics, optimization and risk
-- Trading and operational process automation
-- Data pipelines and financial business intelligence
-- Artificial intelligence applied to financial services
+## Current focus
 
-## Selected areas of work
+- Applied AI and AI engineering
+- Forward deployed engineering
+- Agentic systems and multi-agent architectures
+- AI-native product development
+- Context engineering and agent harnesses
+- Model Context Protocol (MCP)
+- Enterprise automation and digital transformation
+- Quantitative finance and financial machine learning
+- Foundation models for time-series forecasting
 
-### USD/PEN forecasting
+## Projects and research
 
-Research and development of statistical, machine-learning and foundation-model approaches for forecasting the USD/PEN exchange rate.
+- **Adaptativa Agent OS:** Exploring agentic infrastructure and AI-powered enterprise workflows.
+- **Quotealo:** Designing an AI-first marketplace for service procurement and requests for quotations.
+- **USD/PEN Forecasting:** Research on statistical models, machine learning and time-series foundation models.
+- **Financial Engineering:** Quantitative investment research, relative-value analysis and portfolio analytics.
+- **Business Transformation:** Data integration, process automation and AI-enabled business solutions.
 
-Methods explored include:
+## Technology ecosystem
 
-- ARX and ARIMA-X
-- LASSO
-- CatBoost
-- Walk-forward validation
-- Chronos and Chronos-X
-- TimesFM
-- Moirai
+Python · SQL · PostgreSQL · Git · Docker · Supabase · Railway · Vercel · n8n · MCP · LLMs · Machine Learning · AI Agents
 
-### Quantitative fixed-income analysis
+## Background
 
-Development of tools and methodologies for:
+- Executive experience in institutional investments and capital markets.
+- Master's in Computer Science, Data Science and Artificial Intelligence.
+- Certificate in Quantitative Finance (CQF).
+- Economics and Finance background.
 
-- Relative-value analysis
-- Credit spread monitoring
-- Mean-reversion screening
-- Yield-curve comparison
-- Cross-currency curve normalization
-- Identification of trading opportunities
+## Philosophy
 
-### Trading automation
+Technology creates value when it solves real problems.
 
-Design of solutions to reduce manual work, execution risk and operational errors in trading workflows, including:
-
-- Automated generation of trading instructions
-- Simultaneous processing of multi-leg transactions
-- Settlement-limit controls
-- Order capture and traceability
-- Financial business intelligence
-
-## Technology
-
-`Python` · `SQL` · `Pandas` · `NumPy` · `scikit-learn` · `CatBoost`  
-`PyTorch` · `Jupyter` · `Git` · `GitHub` · `Power BI` · `Excel/VBA`
-
-## Financial markets
-
-Fixed Income · Equities · FX · Derivatives · Portfolio Analytics  
-Relative Value · Yield Curves · Credit Analysis · VaR · Forecasting
-
-## Current interests
-
-I am currently focused on:
-
-- Foundation models for financial time series
-- AI agents for financial workflows
-- Quantitative investment research
-- Automation of capital-markets processes
-- Digital transformation in financial institutions
+My approach combines business understanding, quantitative reasoning and hands-on technical implementation to turn complex challenges into practical solutions.
 
 ## Connect
 
-- [LinkedIn](https://www.linkedin.com/in/carlospalma2/)
-- Email: carpalmar@gmail.com
+[LinkedIn](https://www.linkedin.com/in/carlospalma2/) · [Email](mailto:carpalmar@gmail.com)
